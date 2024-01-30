@@ -25,3 +25,5 @@ Here's a guide on installing and messing around with Metagoofil: [Metagoofil and
 
 Also a link to my bash script for scanning the files and downloading them to separate .txt files: [download.bash](https://github.com/seabar24/SEC-335/blob/Home/download.bash)
 ## Reflection 
+
+I found learning about passive reconnaissance to be quite interesting and a refreshing look at IT Security. Learning the methods of how it happens and what can be found is quite frightening but intriguing to try and figure out ways to maybe prevent against these. Learning this much already at the start has me excited for everything else to come along with Ethical Hacking.
