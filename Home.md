@@ -24,3 +24,10 @@
 
 > Journal Entry
 - [Week 2](https://github.com/seabar24/SEC-335/wiki/Week-2)
+
+# Week 3 Docs and Journal Entries
+> This weeks files from Activity 3.1 - DNS Enumeration
+- [portscanner2.sh](https://github.com/seabar24/SEC-335/blob/Home/portscanner2.sh)
+
+> Journal Entry
+- [Week 3]()
