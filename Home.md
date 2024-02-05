@@ -31,4 +31,4 @@
 - [dns-resolver.sh](https://github.com/seabar24/SEC-335/blob/Home/dns-resolver.sh)
 - [portscanned2.csv](https://github.com/seabar24/SEC-335/blob/Home/portscanned2.csv)
 > Journal Entry
-- [Week 3]()
+- [Week 3](https://github.com/seabar24/SEC-335/wiki/Week-3)
