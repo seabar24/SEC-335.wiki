@@ -16,5 +16,11 @@
 - [sweep2.txt](https://github.com/seabar24/SEC-335/blob/Home/sweep2.txt)
 - [sweep3.txt](https://github.com/seabar24/SEC-335/blob/Home/sweep3.txt)
 
+> This weeks files from Lab 2.1 - Port Scanning 1
+- [portscanner.sh](https://github.com/seabar24/SEC-335/blob/Home/portscanner.sh)
+- [mytargets.txt](https://github.com/seabar24/SEC-335/blob/Home/mytargets.txt)
+- [mytcpports.txt](https://github.com/seabar24/SEC-335/blob/Home/mytcpports.txt)
+- [portscanned.csv](https://github.com/seabar24/SEC-335/blob/Home/portscanned.csv)
+
 > Journal Entry
 - [Week 2](https://github.com/seabar24/SEC-335/wiki/Week-2)
