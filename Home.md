@@ -28,6 +28,7 @@
 # Week 3 Docs and Journal Entries
 > This weeks files from Activity 3.1 - DNS Enumeration
 - [portscanner2.sh](https://github.com/seabar24/SEC-335/blob/Home/portscanner2.sh)
-
+- [dns-resolver.sh](https://github.com/seabar24/SEC-335/blob/Home/dns-resolver.sh)
+- [portscanned2.csv]()
 > Journal Entry
 - [Week 3]()
