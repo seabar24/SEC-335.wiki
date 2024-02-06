@@ -70,6 +70,15 @@ Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' 
 ```
 Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
+
+### xfreerdp on Kali
+
+Make sure xfreerdp is installed on your Kali box. Link to Install: [xfreerdp](https://www.freerdp.com/)
+
+Once installed, the run the following command to initiate a Remote Desktop Connection:
+```
+xfreerdp /f /u:USERNAME /p:PASSWORD /v:HOST[:PORT]
+```
 ## Nmap Filters
 
 - `sn` - Ping Scan. Disables port scan and shows hosts that are up
