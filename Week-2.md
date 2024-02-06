@@ -81,10 +81,12 @@ xfreerdp /f /u:USERNAME /p:PASSWORD /v:HOST[:PORT]
 ```
 ## Nmap Filters
 
-- `sn` - Ping Scan. Disables port scan and shows hosts that are up
-- `p` - Specify a port
-- `Pn` - Treats all hosts as online
+- `sn` - Ping Scan. Disables port scan and shows hosts that are up.
+- `p` - Specify a port. Can also be done as `p1-6000` for example to do a specified range.
+- `Pn` - Treats all hosts as online.
+- `sV` - Enables a version scan to detect what version of a service is running
+- `A` - Does a more verbose version/host scan than `sV`.
 
 ## Reflection
 
-`nmap` seems to be the more detailed and verbose way of doing Host Discovery. It was able to find the host for `10.0.5.31` compared to the fping and bash script. Overall, the lab was pretty straight forward and I'm glad to have these scripts both within this journal entry and on the wiki page for future use!
+`nmap` seems to be the more detailed and verbose way of doing Host Discovery. It was able to find the host for `10.0.5.31` compared to the fping and bash script. Overall, the labs were pretty straight forward and I'm glad to have these scripts both within this journal entry and on the wiki page for future use!
