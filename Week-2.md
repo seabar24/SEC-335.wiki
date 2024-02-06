@@ -72,7 +72,8 @@ Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
 ## Nmap Filters
 
-- `sn` - Ping Scan. Disables port scan and shows hosts that are up.
+- `sn` - Ping Scan. Disables port scan and shows hosts that are up
+- `p` - Specify a port
 - `Pn` - Treats all hosts as online
 
 ## Reflection
