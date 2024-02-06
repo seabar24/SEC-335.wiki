@@ -57,7 +57,7 @@ The `portscanner.sh` would in-take two parameters, [mytargets.txt](https://githu
 ![image](https://github.com/seabar24/SEC-335/assets/71162295/0460c4fd-2cfa-4f52-86d6-c5821329c52b)
 
 ### Enabling RDP on Windows
-**To enable RDP on Windows via `GUI`:
+**To enable RDP on Windows via `GUI`:**
 
 `Settings` > `System` > `Remote Desktop` > `Enable Remote Desktop: ON`
 
