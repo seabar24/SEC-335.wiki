@@ -1,6 +1,8 @@
 ## Host Discovery
 For Host Discovery, there was first the enumeration of the `10.0.5.0/24` network via **living-off-the-land** techniques and tools.
 
+### Bash Scripting
+
 Along with this initial pinging out was a script I made for pinging out in a range of IPs from `10.0.5.2-50`. The script will only output `UP` IP Addresses
 
 Link to ping script: [pingips.bash](https://github.com/seabar24/SEC-335/blob/Home/pingips.bash)
