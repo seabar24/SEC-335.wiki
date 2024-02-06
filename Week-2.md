@@ -37,10 +37,29 @@ Output: [sweep3.txt](https://github.com/seabar24/SEC-335/blob/Home/sweep3.txt)
 ![image](https://github.com/seabar24/SEC-335/assets/71162295/9d159891-9c59-479f-9b2f-9d3f01458548)
 
 ## Port Scanning
+Using the command:
+```
+bash -c "echo >/dev/tcp/10.0.5.21/80"
+```
+
+You can make a TCP connection to the host `10.0.5.21` via port `80`. 
+
+`/dev/tcp/host/port` is a device driver that is used to open a TCP connection to the target port. A device driver is a software program that manages the computer’s hardware without a UI.
+
+With this in mind, we can create a script that will scan for Open Ports in a range of Hosts.
+
+Link to port scanner script: [portscanner.sh](https://github.com/seabar24/SEC-335/blob/Home/portscanner.sh)
+
+Output: [portscanned.csv](https://github.com/seabar24/SEC-335/blob/Home/portscanned.csv)
+
+The `portscanner.sh` would in-take two parameters, [mytargets.txt](https://github.com/seabar24/SEC-335/blob/Home/mytargets.txt) for the list of Hosts and [mytcpports.txt](https://github.com/seabar24/SEC-335/blob/Home/mytcpports.txt) for the list of Ports. It would then scan through all the hosts and show only the ports that are open. As well as outputting it to a .csv file.
+
+![image](https://github.com/seabar24/SEC-335/assets/71162295/0460c4fd-2cfa-4f52-86d6-c5821329c52b)
 
 ## Nmap Filters
 
 - `sn` - Ping Scan. Disables port scan and shows hosts that are up.
+- `Pn` - Treats all hosts as online
 
 ## Reflection
 
