@@ -32,5 +32,9 @@
 - [portscanned2.csv](https://github.com/seabar24/SEC-335/blob/Home/portscanned2.csv)
 - [dns-server2.txt](https://github.com/seabar24/SEC-335/blob/Home/dns-server2.txt)
 - [zt.txt](https://github.com/seabar24/SEC-335/blob/Home/zt.txt)
+
+> This weeks file from Assignment 3.1 - Powershell and DNS
+- [dns-resolver.ps1](https://github.com/seabar24/SEC-335/blob/Home/dns-resolver.ps1)
+
 > Journal Entry
 - [Week 3](https://github.com/seabar24/SEC-335/wiki/Week-3)
