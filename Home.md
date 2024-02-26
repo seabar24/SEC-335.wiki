@@ -38,3 +38,15 @@
 
 > Journal Entry
 - [Week 3](https://github.com/seabar24/SEC-335/wiki/Week-3)
+
+# Week 4 Docs and Journal Entries
+> This weeks files from Activity 4.1 - Exploiting Cupcake
+
+> Journal Entry
+- [Week 4](https://github.com/seabar24/SEC-335/wiki/Week-4)
+
+# Week 5 Docs and Journal Entries
+> This weeks files from Lab 5.1: Password-Guessing
+
+> Journal Entry
+- [Week 5](https://github.com/seabar24/SEC-335/wiki/Week-5)
