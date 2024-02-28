@@ -41,7 +41,7 @@
 
 # Week 4 Docs and Journal Entries
 > This weeks files from Activity 4.1 - Exploiting Cupcake
-
+- [pw.txt](https://github.com/seabar24/SEC-335/blob/Home/pw.txt)
 > Journal Entry
 - [Week 4](https://github.com/seabar24/SEC-335/wiki/Week-4)
 
