@@ -47,6 +47,14 @@
 
 # Week 5 Docs and Journal Entries
 > This weeks files from Lab 5.1: Password-Guessing
+- [bilbo_mangled.txt](https://github.com/seabar24/SEC-335/blob/Home/bilbo_mangled.txt)
+- [bilbo_short.txt](https://github.com/seabar24/SEC-335/blob/Home/bilbo_short.txt)
+- [frodo_mangled.txt](https://github.com/seabar24/SEC-335/blob/Home/frodo_mangled.txt)
+- [frodo_short.txt](https://github.com/seabar24/SEC-335/blob/Home/frodo_short.txt)
+- [pippin_mangled.txt](https://github.com/seabar24/SEC-335/blob/Home/pippin_mangled.txt)
+- [pippin_short.txt](https://github.com/seabar24/SEC-335/blob/Home/pippin_short.txt)
+- [samwise_mangled.txt](https://github.com/seabar24/SEC-335/blob/Home/samwise_mangled.txt)
+- [samwise_short.txt](https://github.com/seabar24/SEC-335/blob/Home/samwise_short.txt)
 
 > Journal Entry
 - [Week 5](https://github.com/seabar24/SEC-335/wiki/Week-5)
