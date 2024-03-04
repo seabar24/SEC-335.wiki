@@ -98,4 +98,8 @@ sudo hydra -l samwise -P pw.txt 10.0.5.23 -t 4 ssh
 In this example, the user samwise was the one with the password to enter into cupcake. Hydra will show you the successful password to use and from there, you can SSH into the cupcake host using the username@ipaddr and the password given by hydra.
 
 ## Part 6 - Root Compromise
+
+This video will guide you along with Elevating Privileges on Cupcake:
+
+[Privilege Elevation on Cupcake](https://drive.google.com/file/d/1nw31ETgd-U9_pUUg_Dfuegn7WeVKgl0W/view?usp=sharing)
 ## Questions
