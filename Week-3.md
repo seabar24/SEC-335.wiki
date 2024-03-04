@@ -49,5 +49,43 @@ Output:
 - `dns-server`: This option specifies the DNS server to use for reverse DNS resolution.
 
 ## Zone Transfer
+For the zone transfer, we will be using [dig](https://digi.ninja/projects/zonetransferme.php) which will output our results to a zt.txt file. We will then filter out the file to find hostnames and asscoiated IPs. 
+
+First, use the following dig command to find the name servers. 
+
+This is querying the DNS Server for 8.8.8.8 and finding the Name Server Records for the domain `zonetransfer.me`:
+```
+dig @8.8.8.8 +short NS zonetransfer.me
+```
+
+Output:
+
+![image](https://github.com/seabar24/SEC-335/assets/71162295/6b621b5b-ad15-4ca9-a6e9-b8c8aa38a34e)
+
+- `+short`: This option is used to display only the essential information in a concise format. Helps to simplify outputs.
+- `NS`: This specifies the type of DNS record to query for. In this example, it's a Name Server (NS).
+
+Then attempt doing the zone transfer with the two Name Servers:
+```
+dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt
+
+dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt
+```
+
+- `axfr`: This specifies a DNS zone transfer. It is a mechanism for replicating the entire DNS database from one DNS server to another.
+- `> zt.txt`: This redirects the standard output to a file named "zt.txt," overwriting the file if it already exists.
+- `>> zt.txt`: This appends the standard output to the file "zt.txt," preserving any existing content in the file.
+
+Then use this command to filter out the zt.txt file to get the hostname and associated IP:
+```
+cat zt.txt | awk '$4 ~ /^A$/ {print$1","$5}'
+```
+
+Output:
+
+![image](https://github.com/seabar24/SEC-335/assets/71162295/b4b07eef-6745-49e2-add9-e88b9b321bb6)
+
 
 ## Reflection
+
+This was definitely was a useful lab for learning about DNS Servers and finding hostnames as well as name schemes. These will help when trying to infiltrate a host based on insecure servers and where to find certain hostnames to what IP Address. Dig is a useful tool for doing DNS Queries and Zone Transfers.  
