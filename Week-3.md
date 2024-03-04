@@ -31,7 +31,22 @@ Output:
 
 ![image](https://github.com/seabar24/SEC-335/assets/71162295/d1b8ddc1-219f-459f-ad80-b07fbb07d966)
 
-- `Pn`: 
+- `Pn`: This option disables host discovery and treats all specified hosts as online.
+- `open`: This option tells Nmap to show only open (responsive) ports in the output.
+- `p`: Specifies the port to scan.
+- `oG`: This option specifies the output format and file name.
+
+The following nmap command will list out targets while specifying a dns server. In this example, we filter the naming scheme shown before to print relevant dns servers:
+```
+sudo nmap -sL 10.0.5.1-254 --dns-server 10.0.5.22 | awk '$5 ` /sh.*ire.org/ {print $5,$6}'
+```
+
+Output:
+
+![image](https://github.com/seabar24/SEC-335/assets/71162295/d754950c-13d4-4aff-8384-ee73de97d818)
+
+- `sL`: This option is used to perform a list scan. It doesn't send any packets to the target hosts but simply lists the hosts that would be scanned based on the specified target IP range.
+- `dns-server`: This option specifies the DNS server to use for reverse DNS resolution.
 
 ## Zone Transfer
 
