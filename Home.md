@@ -1,5 +1,7 @@
 > Main Wiki for Ethical Hacking and Pen. Testing with links to Documents and Journal Entries for each week.
 
+- [passwords.csv](https://github.com/seabar24/SEC-335/blob/Home/passwords.csv)
+
 # Week 1 Docs and Journal Entries
 > This weeks files from Activity 1.2 Passive Recon Group Activity
 - [Generator.txt](https://github.com/seabar24/SEC-335/blob/Home/Generator.txt)
