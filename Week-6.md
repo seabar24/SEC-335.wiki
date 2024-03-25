@@ -44,6 +44,39 @@ john --wordlist=/usr/share/wordlists/rockyou.txt unshadowed.txt
 ```
 - `wordlist`: Sets the wordlist to be used against unshadowed.txt
 
+This process will take awhile, but eventually you should see a similar output like this:
+
+![image](https://github.com/seabar24/SEC-335/assets/71162295/946480c8-3b51-4396-a41d-2c21d9ec08c8)
+
+Using python, we can reverse engineer the shadow file and the plaintext passwords given to use from `John the Ripper` to see that the salts and hash from the unshadowed.txt are the same. (In this example, we will use the user `galadriel`):
+
+```
+python3
+from passlib.hash import sha512_crypt
+print(sha512_crypt.hash('<password>',rounds=1000,salt='<salt>'))
+```
+
+![image](https://github.com/seabar24/SEC-335/assets/71162295/a3b3d068-3b86-42c2-b286-49d2e7d03bb7)
 ## Hashcat
+We can use another tool called [hashcat](https://www.kali.org/tools/hashcat/) to help with our password cracking.
+
+Running the following command will use hashcat to crack passwords from the `unshadowed.txt` using the wordlist from before:
+```
+hashcat -m 1800 -a 0 -o unshadowed_cracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt
+```
+
+- `m`: Sets the hash type to be used. (1800 is SHA-512)
+- `a`: Sets the attack mode (This will be Straight)
+- `o`: Output file
+- `unshadowed.txt`: Input file
+- `/usr/share/wordlists/rockyou.txt`: The path to wordlist for cracking
+
+In my example, I forgot to put only the unshadowed.txt output of galadriel in and it resulted in `galadriel_cracked.txt` being the output for all of the users within `unshadowed.txt`. If you only want one of the outputs, create a separate file with only the unshadowed.txt output of that user and use that as the input file.
+
+![image](https://github.com/seabar24/SEC-335/assets/71162295/8891a613-1ad6-4b2d-a557-8c57a3b9c0b9)
+
+Here's a link to my saved passwords from previous labs: [passwords.csv](https://github.com/seabar24/SEC-335/blob/Home/passwords.csv)
 
 ## Reflection
+
+Password cracking was a fun experience to learn some of the common tools and what goes into cracking passwords. Though nowadays, I think a large majority of the population has grown past having simple passwords that can be found using the wordlist of rockyou.txt. Things have become more complex and you need to know more about your target to have a chance at cracking their password.
