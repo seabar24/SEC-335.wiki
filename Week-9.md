@@ -91,6 +91,6 @@ Now we should be able to sign in using ssh to `gloin@10.0.5.31`
 
 Some suggestions for a System Administrator to consider would be prepared statements and not reusing passwords. Prepare Statements are as they sound, they are prepared statements within the database that will prepare the SQL code and store the results before executing it, separating it from the data. This helps prevent against SQL Injections immensely. Another benefit would be to not use the same Administrative Password between different services to make it more difficult for hackers to attempt to gain access from service to actual server. 
 
-# Trouble
+## Trouble in the Lab
 
 The main trouble I had during the lab was trying to get the correct SQL Commands and looking into the admin_list for doing the admin_list SQL Injection. Other than that, it wasn't too bad. I had some errors with hashcat not showing the password, but it eventually worked by making be put into an output file. 
