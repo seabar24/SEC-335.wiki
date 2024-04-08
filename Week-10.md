@@ -35,3 +35,4 @@ In this example, I also used `grep` to find the `/etc/test.txt` as it's a REALLY
 - `find / -perm -4000 2>/dev/null` - Finds SUID files
 - `find / -perm -o+w 2>/dev/null` - Finds World Writable Files
 
+## Exploiting Nancurunir
