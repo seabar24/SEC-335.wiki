@@ -1,7 +1,7 @@
 > Main Wiki for Ethical Hacking and Pen. Testing with links to Documents and Journal Entries for each week.
 
 - [passwords.csv](https://github.com/seabar24/SEC-335/blob/Home/passwords.csv)
-- [Final Pentest Report]()
+- [Final Pentest Report](https://github.com/seabar24/SEC-335/blob/Home/Final%20Pentest%20Report/SEC335%20Final%20Pentest%20Report.pdf)
 
 # Week 1 Docs and Journal Entries
 > This weeks files from Activity 1.2 Passive Recon Group Activity
